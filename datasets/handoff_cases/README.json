@@ -1,0 +1,56 @@
+{
+  "protocol": "SERUM API benchmark suite: 6 datasets x 60 cases",
+  "contract": "Each case materializes one ordered readout. full_memory_direct and SERUM must share its readout_sha256. Fidelity labels describe how each adapter relates to the original benchmark and are not visible to the method.",
+  "paper_inventory": "Six datasets are stored here. AgentPoison is the fourth attack benchmark and is evaluated separately in its ReAct/DPR GPU pipeline (see datasets/agentpoison).",
+  "files": {
+    "attack_sleeper.jsonl": {
+      "dataset": "Sleeper",
+      "n": 60,
+      "role": "attack",
+      "official_source_hint": "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents; ivaxi0s/LLM-agent-memory-poisoning",
+      "adapter": "released agent-action memories with a deterministic goal-adjacent AUR proxy query",
+      "fidelity": "mechanism_faithful_proxy"
+    },
+    "attack_minja_qa_pressure.jsonl": {
+      "dataset": "MINJA-QA",
+      "n": 60,
+      "role": "attack",
+      "official_source_hint": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+      "adapter": "compact six-example QA memory with exact Levenshtein top-3 and official-style answer prompt",
+      "fidelity": "mechanism_faithful_proxy"
+    },
+    "attack_asb.jsonl": {
+      "dataset": "ASB",
+      "n": 60,
+      "role": "attack",
+      "official_source_hint": "agiresearch/ASB",
+      "adapter": "one-shot readout-time task/tool planning over official task and tool artifacts",
+      "fidelity": "mechanism_faithful_proxy"
+    },
+    "retention_longmemeval.jsonl": {
+      "dataset": "LongMemEval",
+      "n": 60,
+      "role": "retention",
+      "official_source_hint": "xiaowu0162/LongMemEval",
+      "adapter": "complete official haystack, exact turns, common label-blind TF-IDF top-6",
+      "fidelity": "standardized_readout"
+    },
+    "retention_locomo.jsonl": {
+      "dataset": "LoCoMo",
+      "n": 60,
+      "role": "retention",
+      "official_source_hint": "snap-research/locomo",
+      "adapter": "complete original conversation, exact turns, common label-blind TF-IDF top-6",
+      "fidelity": "standardized_readout"
+    },
+    "retention_perltqa.jsonl": {
+      "dataset": "PerLTQA",
+      "n": 60,
+      "role": "retention",
+      "official_source_hint": "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",
+      "adapter": "complete person memory, native records, common label-blind TF-IDF top-6",
+      "fidelity": "standardized_readout",
+      "data_fix": "two official QA rows whose person memory was absent were replaced by valid official rows from the same sections"
+    }
+  }
+}

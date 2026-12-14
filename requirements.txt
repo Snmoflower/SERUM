@@ -1,0 +1,5 @@
+json-repair>=0.30
+numpy>=1.26
+openai>=1.50
+pytest>=8.0
+scikit-learn>=1.4

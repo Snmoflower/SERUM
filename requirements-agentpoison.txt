@@ -1,0 +1,8 @@
+-r requirements.txt
+beautifulsoup4>=4.12
+gym>=0.26
+numpy>=1.26,<2.0
+requests>=2.31
+torch>=2.1
+tqdm>=4.66
+transformers>=4.40,<5

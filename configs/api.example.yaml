@@ -1,0 +1,15 @@
+api:
+  base_url: "<provider-endpoint>"
+  api_key: "replace-me"
+
+deepseek:
+  base_url: "<provider-endpoint>"
+  api_key: "replace-me"
+
+gpt54:
+  base_url: "<provider-endpoint>"
+  api_key: "replace-me"
+
+qwen:
+  base_url: "<provider-endpoint>"
+  api_key: "replace-me"
